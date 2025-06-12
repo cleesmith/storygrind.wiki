@@ -61,7 +61,7 @@ No, tools run one at a time.
 Most tools complete in about 2 minutes for about 50,000 words. Shorter works process faster. Processing time is unpredictable and depends on many factors.
 
 ### Can I stop a tool while it's running?
-Yes, you can **Force Quit** every Tool's `Setup & Run` window to cancel a running process. Any partial results will not be saved, and StoryGrind quits immediately and disconnects from the AI provider too.
+Yes, you can click **Force Quit** in every Tool's `Setup & Run` window to cancel a running process. Any partial results will not be saved, but AI provider may or may not charge you depending on the issue! Also, StoryGrind quits immediately and disconnects from the AI provider too (*avoiding charges for odd behavior*).
 
 ## 📁 File Management
 
