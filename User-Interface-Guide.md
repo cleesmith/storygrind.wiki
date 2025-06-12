@@ -1,4 +1,4 @@
-
+## Main screen
 ![StoryGrind dark](../blob/main/resources/01_main_screen.png?raw=true)
 
 ![StoryGrind light](../blob/main/resources/02_main_screen_light.png?raw=true)
