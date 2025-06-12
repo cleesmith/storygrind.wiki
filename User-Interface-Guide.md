@@ -1,8 +1,10 @@
-## Main screen
+## Main screen dark mode
 ![StoryGrind dark](../blob/main/resources/01_main_screen.png?raw=true)
 
+## Main screen light mode
 ![StoryGrind light](../blob/main/resources/02_main_screen_light.png?raw=true)
 
+## App Settings
 ![StoryGrind Setting](../blob/main/resources/03_main_settings.png?raw=true)
 
 ![StoryGrind Setting](../blob/main/resources/04_main_projects.png?raw=true)
