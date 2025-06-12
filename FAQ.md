@@ -75,7 +75,7 @@ Every tool run creates a new timestamped file. Old results are never overwritten
 Yes, you can delete any files in your project folders using your computer's file manager (Finder on Mac, File Explorer on Windows). You have full control over your writing and subfolders within `~/writing_with_storygrind/` and if you delete a subfolder then StoryGrind is no longer aware of that writing project.
 
 ### How do I backup my projects?
-Simply copy the entire `~/writing_with_storygrind/` folder to your backup location. Everything is stored in standard text files. Even better, create a repository on Github for  `~/writing_with_storygrind/` and use Github Desktop to commit/push your writing which serves as a backup with history. So your precious words are taken of and can be made private.
+Simply copy the entire `~/writing_with_storygrind/` folder to your backup location. Everything is stored in standard text files. Even better, create a repository on Github for  `~/writing_with_storygrind/` and use the Github Desktop app to commit/push your writing. That repository then serves as a backup with a history (you can view and restore old writing). So your precious words are taken of care, a legacy, and the repository can be made private so only you can see.
 
 ## 🔧 Technical Issues
 
