@@ -26,7 +26,7 @@ StoryGrind is a free desktop application that helps writers, authors, and editor
 - **Google Gemini** - Easy to get started
 - **OpenAI GPT's and o's** - Widely used and familiar
 
-**Non-AI tools** (spell check, file conversion, word counting) work without any API key.
+**Non-AI tools** (fast spell check, file conversion: .docx ↔️ .txt) work without any API key.
 
 ## 📋 Documentation Quick Links
 
