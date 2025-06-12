@@ -61,7 +61,7 @@ No, tools run one at a time.
 Most tools complete in about 2 minutes for about 50,000 words. Shorter works process faster. Processing time is unpredictable and depends on many factors.
 
 ### Can I stop a tool while it's running?
-Yes, you can click **Force Quit** in every Tool's `Setup & Run` window to cancel a running process. Any partial results will not be saved, but AI provider may or may not charge you depending on the issue! Also, StoryGrind quits immediately and disconnects from the AI provider too (*avoiding charges for odd behavior*).
+Yes, you can click **Force Quit** in every Tool's `Setup & Run` window to cancel a running process. Any partial results will not be saved, and your AI provider may or may not charge you depending on the issue! Also, StoryGrind's **Force Quit** quits immediately and disconnects from the AI provider too (*avoiding charges for odd AI behavior*).
 
 ## 📁 File Management
 
@@ -72,7 +72,7 @@ StoryGrind includes a basic text editor for viewing and making quick edits to re
 Every tool run creates a new timestamped file. Old results are never overwritten, so you can track your progress over time.
 
 ### Can I delete tool results?
-Yes, you can delete any files in your project folders using your computer's file manager (Finder on Mac, File Explorer on Windows).
+Yes, you can delete any files in your project folders using your computer's file manager (Finder on Mac, File Explorer on Windows). You have full control over your writing and subfolders within `~/writing_with_storygrind/` and if you delete a subfolder then StoryGrind is no longer aware of that writing project.
 
 ### How do I backup my projects?
 Simply copy the entire `~/writing_with_storygrind/` folder to your backup location. Everything is stored in standard text files. Even better, create a repository on Github for  `~/writing_with_storygrind/` and use Github Desktop to commit/push your writing which serves as a backup with history. So your precious words are taken of and can be made private.
