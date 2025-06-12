@@ -21,14 +21,14 @@ All three providers (Google Gemini, Anthropic Claude, OpenAI) work well with Sto
 
 ### How do I get an API key?
 Visit the provider's website:
-- [Google Gemini](https://aistudio.google.com/app/apikey)
-- [Anthropic Claude](https://console.anthropic.com/)
-- [OpenAI](https://platform.openai.com/)
+- [Anthropic Claude](https://console.anthropic.com/) - money upfront
+- [Google Gemini](https://aistudio.google.com/app/apikey) - pay-as-you-go
+- [OpenAI](https://platform.openai.com/) - money upfront
 
 Follow our [API Setup Guide](API-Setup-Guide) for detailed instructions.
 
 ### Can I use multiple API keys?
-You can have multiple keys in your `.env` file, but StoryGrind will use only one provider at a time. Switch by commenting/uncommenting lines in your `.env` file.
+You can have multiple keys in your `.env` file, but StoryGrind will use only one provider/model at a time. You can use **Settings** in StoryGrind to switch between your AI providers/models.
 
 ### Where do I put my API key?
 Create a `.env` file in your home directory (`~/.env` on Mac, `C:\Users\YourName\.env` on Windows) and add your key. See the [API Setup Guide](API-Setup-Guide) for details.
