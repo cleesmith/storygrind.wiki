@@ -99,10 +99,7 @@ Check that:
 ### Can I use StoryGrind for non-fiction?
 While designed for fiction, many tools work well for creative non-fiction, memoirs, and narrative essays. Technical writing might not benefit as much. You can also over-write a default prompt to make it more suitable for non-fiction. If you change your mind, just edit the prompt file and make it blank/empty which will restore the default prompt.
 
-### Can multiple people use the same API key?
-No.
-
-### How do I share results with beta readers or editors?
+### How do I share results with beta readers or other editors?
 Tool results are saved as plain text files that can be shared.
 
 ## 🔄 Updates & Support
