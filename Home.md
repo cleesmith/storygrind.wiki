@@ -13,7 +13,7 @@ StoryGrind is a free desktop application that helps writers, authors, and editor
 ## 📖 What Makes StoryGrind Special?
 
 - **Free App** - No subscriptions to StoryGrind itself
-- **100% Text** - All about **words** (*yours*) in plain text, easy for AI eyes, portable to everywhere
+- **100% Text** - All the way down, it's about **words** (*yours*) in plain text, easy for AI eyes, portable to everywhere
 - **You Control Your AI Usage** - Use your own API keys with the provider of your choice
 - **Your Words Stay Yours** - Everything is stored locally on your computer
 - **Professional-Grade Tools** - 25+ editing and analysis tools
