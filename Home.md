@@ -34,7 +34,7 @@ StoryGrind is a free desktop application that helps writers, authors, and editor
 - [Installation Guide](Installation-Guide) - Download and install StoryGrind
 - [API Setup Guide](API-Setup-Guide) - Connect your AI provider
 - [Your First Project](Getting-Started) - Create and manage projects
-- [Understanding the Interface](User-Interface-Guide)
+- [Quick View of App's Interface](User-Interface-Guide)
 
 ### Tools & Features
 - [AI Editing Tools](AI-Editing-Tools) - Developmental, line, and copy editing
