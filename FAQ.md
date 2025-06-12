@@ -58,7 +58,7 @@ For most writers, start with "Tokens & Words Counter" to test your setup, then t
 No, tools run one at a time. However, you can run them in sequence quickly since each tool operates independently.
 
 ### How long do tools take to run?
-Most tools complete in 2-5 minutes for a full-length novel. Shorter works process faster. Processing time depends on your internet connection and the AI provider's response time.
+Most tools complete in 2-5 minutes for a full-length novel. Shorter works process faster. Processing time is unpredictable and depends on many factors.
 
 ### Can I stop a tool while it's running?
 Yes, you can close the tool dialog to cancel a running process. Any partial results will not be saved.
