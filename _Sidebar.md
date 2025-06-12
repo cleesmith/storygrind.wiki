@@ -9,8 +9,6 @@
 - [Customizing Prompts](Customizing-Prompts)
 
 ## 💡 Help & Tips
-- [Best Practices](Best-Practices)
-- [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 
 ## 🔗 Links
