@@ -14,7 +14,7 @@ StoryGrind is a free desktop application that helps writers, authors, and editor
 
 - **Free App** - No subscriptions to StoryGrind itself
 - **You Control Your AI Usage** - Use your own API keys with the provider of your choice
-- **Your Words Stay Yours** - Everything runs locally on your computer
+- **Your Words Stay Yours** - Everything is stored locally on your computer
 - **Professional-Grade Tools** - 25+ editing and analysis tools
 - **Multiple AI Providers** - Choose from Claude, Gemini, or OpenAI
 - **Writer-Friendly** - Built by writers, for writers
