@@ -6,7 +6,7 @@
 Yes! StoryGrind itself is completely free and open source. However, AI-powered tools require an API key from a provider (Google, Anthropic, or OpenAI), and those providers charge for usage. Non-AI tools (spell check, file conversion) work without any API key.
 
 ### What file formats does StoryGrind support?
-StoryGrind works with plain text only- `.txt` files, and the Tools only use `.txt`. It can also convert between these formats: `.docx` to `.txt` and vice versa. All output files are saved as `.txt` for maximum compatibility.
+StoryGrind works with plain text only- `.txt` files, and the Tools only use `.txt`. For convenience, it can also convert between these formats: `.docx` to `.txt` and vice versa. All output files are saved as `.txt` for maximum compatibility.
 
 ### Where are my files stored?
 Everything is stored locally on your computer in the `~/writing_with_storygrind/` directory. StoryGrind cannot access files outside this directory for security reasons.
