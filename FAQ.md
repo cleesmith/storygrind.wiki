@@ -9,7 +9,25 @@ Yes! StoryGrind itself is completely free and open source. However, AI-powered t
 StoryGrind works with plain text only- `.txt` files, and the Tools only use `.txt`. For convenience, it can also convert between these formats: `.docx` to `.txt` and vice versa. All output files are saved as `.txt` for maximum compatibility.
 
 ### Where are my files stored?
-Everything is stored locally on your computer in the `~/writing_with_storygrind/` directory. StoryGrind cannot access files outside this directory for security reasons.
+Where are my files stored?
+
+Everything is stored locally on your computer in the ~/writing_with_storygrind/ directory.
+
+Inside the main ~/writing_with_storygrind/ folder, you'll find individual subfolders for each of your projects. Each subfolder represents a separate story, book, novel, or writing project. For example:
+
+```
+~/writing_with_storygrind/
+  ├── my-first-novel/
+  ├── short-story-collection/
+  ├── memoir-draft/
+  └── fantasy-series-book-1/
+```
+
+This organization keeps your different writing projects completely separate and organized, making it easy to manage multiple stories at once.
+
+While StoryGrind's tools work only with .txt plain text files, your project subfolders may also contain .docx files (which can be converted to .txt), .vellum files, images, or other related files from your other writing apps like Word, Pages, Google Docs, Scrivener, Vellum, and similar programs. StoryGrind will ignore these non-.txt files, but keeping everything related to a writing project in a single subfolder helps you stay organized and ensures all your project materials are in one place.
+
+For backing up your work, you can sync your writing folder to cloud storage services like iCloud, Dropbox, or Google Drive. This protects your manuscripts and lets you access them from other devices. For writers who want to track changes to their work over time, GitHub is another option that saves every version of your files automatically.
 
 ### Can I use StoryGrind offline?
 The app itself runs offline, but AI tools require an internet connection to communicate with your chosen AI provider. Non-AI tools work completely offline.
