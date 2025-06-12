@@ -17,14 +17,14 @@ StoryGrind is a free desktop application that helps writers, authors, and editor
 - **Your Words Stay Yours** - Everything is stored locally on your computer
 - **Professional-Grade Tools** - 25+ editing and analysis tools
 - **Multiple AI Providers** - Choose from Claude, Gemini, or OpenAI
-- **Writer-Friendly** - Built by writers, for writers
+- **Writer-Friendly** - Built by a writer, for writers
 
 ## 🔑 AI Provider Options
 
 **StoryGrind is FREE** - but AI features require an API key from one of these providers:
-- **Google Gemini** - Easy to get started
 - **Anthropic Claude** - Known for detailed analysis  
-- **OpenAI** - Widely used and familiar
+- **Google Gemini** - Easy to get started
+- **OpenAI GPT's and o's** - Widely used and familiar
 
 **Non-AI tools** (spell check, file conversion, word counting) work without any API key.
 
