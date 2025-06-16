@@ -12,7 +12,7 @@ StoryGrind is a free desktop application that helps writers, authors, and editor
 > 
 > I'm retired, I love books, and I wanted to help writers access AI editing without the usual tech industry nonsense. 
 > 
-> That's it. That's the business model; free from biz.
+> That's it. That's the business model, as in none.
 >
 > If you find StoryGrind helpful, just tell another writer about it. That's all I ask.
 > - From a retired programmer who reads too much
