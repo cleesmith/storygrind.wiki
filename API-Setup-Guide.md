@@ -35,7 +35,7 @@ StoryGrind supports four major AI providers. You only need to choose one to get 
 
 1. **Sign up**: Go to [Google AI Studio](https://aistudio.google.com/app/apikey)
 2. **Create key**: Click "Create API Key"
-3. **Copy key**: Copy the generated key (starts with `AIza...`)
+3. **Copy key**: Copy the generated key
 4. **Save it**: You'll need this for StoryGrind setup
 
 ### Option 2: Anthropic Claude
@@ -43,21 +43,21 @@ StoryGrind supports four major AI providers. You only need to choose one to get 
 1. **Sign up**: Go to [Anthropic Console](https://console.anthropic.com/)
 2. **Add credit**: Add funds to your account 
 3. **Create key**: Navigate to API Keys section → Create new key
-4. **Copy key**: Copy the generated key (starts with `sk-ant-...`)
+4. **Copy key**: Copy the generated key
 
 ### Option 3: OpenAI
 
 1. **Sign up**: Go to [OpenAI Platform](https://platform.openai.com/)
 2. **Add credit**: Add funds to your account
 3. **Create key**: Go to API Keys → Create new secret key
-4. **Copy key**: Copy the generated key (starts with `sk-...`)
+4. **Copy key**: Copy the generated key
 
 ### Option 4: OpenRouter
 
 1. **Sign up**: Go to [OpenRouter](https://openrouter.ai/)
 2. **Add credit**: Add funds to your account (pay-as-you-go)
 3. **Create key**: Go to Keys → Create new key
-4. **Copy key**: Copy the generated key (starts with `sk-or-...`)
+4. **Copy key**: Copy the generated key
 
 ## 🔧 Setting Up StoryGrind
 
