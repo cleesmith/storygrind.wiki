@@ -4,9 +4,9 @@
 
 🆓 **Free & Open Source** - made by a writer, for writers
 
-🔗 **[Download Latest Release](https://slipthetrap.itch.io/storygrind)**
+🔗 **[itch.io Download](https://slipthetrap.itch.io/storygrind)**
 
-🔗 **[Download Latest Release](https://github.com/cleesmith/storygrind/releases)** | **[Report Issues](https://github.com/cleesmith/storygrind/issues)** | **[SlipTheTrap.com](https://slipthetrap.com)**
+🔗 **[Github Download](https://github.com/cleesmith/storygrind/releases)** | **[Report Issues](https://github.com/cleesmith/storygrind/issues)** | **[SlipTheTrap.com](https://slipthetrap.com)**
 
 *"Everyone is a story and has stories in them"* ✨
 
