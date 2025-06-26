@@ -54,7 +54,7 @@ StoryGrind is a free desktop application that helps writers, authors, and editor
 ### Tools & Features
 - [AI Editing Tools](AI-Editing-Tools) - Developmental, line, and copy editing
 - [Manuscript Analysis](Manuscript-Analysis-Tools) - Plot, character, and narrative tools
-- User Tools - create your prompts and tools, as easy as editing a text
+- User Tools - create your prompts and tools; easy as creating a .txt file
 - [Non-AI Tools](Non-AI-Tools) - Spell check, file conversion, and more (FREE)
 - [Customizing AI Prompts](Customizing-Prompts) - Make the tools work your way
 
