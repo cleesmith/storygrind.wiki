@@ -11,7 +11,7 @@ StoryGrind works with plain text only- `.txt` files, and the Tools only use `.tx
 ### Where are my files stored?
 Everything is stored locally on your computer in the `~/writing_with_storygrind/` directory. Where `~` is `C:\` or root drive on Windows, well kind of 🤥.
 
-Inside the main `~/writing_with_storygrind/` folder, you'll find individual subfolders for each of your projects. Each subfolder represents a separate story, book, novel, or writing project. For example:
+Inside the main `~/writing_with_storygrind/` folder, you'll find individual subfolders for each of your projects. Each subfolder represents a separate story, book, novel, or writing project. Along with the editable tool prompts. For example:
 
 ```
 ~/writing_with_storygrind/
