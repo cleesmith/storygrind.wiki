@@ -28,7 +28,7 @@ StoryGrind supports four major AI providers. You only need to choose one to get 
 ### OpenAI (GPT and o Models)
 - Widely used and familiar to many
 - Bring a chest full of money
-- Is a crazy mess with naming models
+- Is a crazy mess with naming models; all whispers and echoes
 - Math maybe, writing no way, editing better
 - [Get API Key](https://platform.openai.com/)
 
