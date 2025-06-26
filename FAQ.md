@@ -78,14 +78,14 @@ A little bit, but not really, as it's the AI that's providing the editing 🪄 m
 ## 🔑 API Keys & Setup
 
 ### Which AI provider should I choose?
-All four providers (Anthropic Claude, Google Gemini, OpenAI, OpenRouter) work well with StoryGrind. Given you have multiple AI API keys, you can switch providers anytime.
+All four providers (OpenRouter, Anthropic Claude, Google Gemini, OpenAI) work well with StoryGrind. Given you have multiple AI API keys, you can switch providers anytime.
 
 ### How do I get an API key?
 Visit the provider's website:
+- [OpenRouter](https://openrouter.ai/) - money upfront, but access to lots of AI models
 - [Anthropic Claude](https://console.anthropic.com/) - money upfront
 - [Google Gemini](https://aistudio.google.com/app/apikey) - pay-as-you-go
 - [OpenAI](https://platform.openai.com/) - money upfront
-- [OpenRouter](https://openrouter.ai/) - pay-as-you-go, access to multiple models
 
 Follow the [API Setup Guide](API-Setup-Guide) for detailed instructions.
 
@@ -93,7 +93,7 @@ Follow the [API Setup Guide](API-Setup-Guide) for detailed instructions.
 Yes, but StoryGrind will use only one provider/model at a time. You can use **Settings** in StoryGrind to switch between your AI providers/models.
 
 ### Where do I put my API key?
-You can use **Settings** in StoryGrind to encrypt/store your API keys. The API keys are not in plain sight and unreadable by humans.
+You can only use **Settings** in StoryGrind to encrypt and store your API keys. Your API keys are not stored in plain sight and unreadable by humans.
 
 ## 🛠️ Using the Tools
 
