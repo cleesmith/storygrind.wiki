@@ -1,4 +1,3 @@
----
 
 📚 **StoryGrind** - Professional A.I.-Powered Manuscript Editing Suite  
 
