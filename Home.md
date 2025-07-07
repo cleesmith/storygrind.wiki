@@ -1,8 +1,3 @@
----
-layout: default
-title: "StoryGrind Installation"
----
-
 # Welcome to StoryGrind 📚✨
 
 **Professional A.I.-Powered Manuscript Editing Suite**
