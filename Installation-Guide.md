@@ -6,8 +6,8 @@ Getting StoryGrind up and running on your computer is straightforward. Follow th
 
 ### Download
 1. Go to the [StoryGrind Releases page](https://github.com/cleesmith/storygrind/releases/latest)
-2. Download the latest `.exe` installer file
-3. The file will be named something like `storygrind-2.0.1-win.exe`
+2. Download the latest `.zip` portable app file
+3. The file will be named something like `Windows_StoryGrind_v???.zip`
 
 ### Install
 1. Double-click the downloaded installer
@@ -24,8 +24,8 @@ Getting StoryGrind up and running on your computer is straightforward. Follow th
 
 ### Download
 1. Go to the [StoryGrind Releases page](https://github.com/cleesmith/storygrind/releases/latest)
-2. Download the latest `.dmg` file
-3. The file will be named something like `storygrind-2.0.1-mac.dmg`
+2. Download the latest `.dmg` installer file
+3. The file will be named something like `Apple_Silicon_StoryGrind_v???.dmg`
 
 ### Install
 1. Double-click the downloaded `.dmg` file
@@ -46,11 +46,10 @@ This message **confirms that Apple has verified the app is safe**, *read the sma
 When you first run StoryGrind, it creates:
 
 ### In Your Home Directory
-- **`.env` file** - Stores your API keys securely
-- **`writing_with_storygrind/` folder** - Contains all your projects
+- **`storygrind_projects/` folder** - Contains all your projects
 
 ### File Access Restrictions
-For security, StoryGrind can only access files in the `writing_with_storygrind` folder. This means:
+For security, StoryGrind can only access files in the `storygrind_projects` folder. This means:
 - ✅ Your writing projects are safe and organized
 - ✅ StoryGrind can't access other files on your computer
 - ⚠️ You'll need to copy manuscripts into project folders
